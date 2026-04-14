@@ -83,7 +83,8 @@ doctype_js = {"Patient Encounter" : "public/js/last_encounter_loader.js"}
 # ------------
 
 # before_install = "medication_duplication.install.before_install"
-# after_install = "medication_duplication.install.after_install"
+after_install = "medication_duplication.install.after_install"
+after_migrate = "medication_duplication.install.after_migrate"
 
 # Uninstallation
 # ------------
